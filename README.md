@@ -7,7 +7,7 @@
 
 **Advanced Phishing Detection & URL Analyzer** — Detect phishing URLs, suspicious emails, and credential harvesting attempts using multi-layered heuristic analysis.
 
-> **Also in redx.** This tool has been ported into [redx](https://github.com/redX000/redx) — a local security toolkit with a web UI — as its **Phishing Inspector** module.
+> **Also in redx.** This tool has been ported into **redx** (private repository, in development) — a local security toolkit with a web UI — as its **Phishing Inspector** module.
 
 ## 🔥 Features
 
@@ -99,9 +99,21 @@ redphish email phishing.eml --json
 | 40-69 | 🟠 MEDIUM RISK | Multiple phishing indicators present |
 | 70-100 | 🔴 HIGH RISK | Strong phishing indicators — likely malicious |
 
-## ⚠️ Disclaimer
+## ⚖️ Responsible use
 
-This tool is designed for **educational purposes and legitimate security research only**. Use responsibly and in compliance with applicable laws. The author is not responsible for any misuse of this tool.
+This is an **independent learning project** for authorised security testing, education and defensive research.
+
+- **What it does:** it analyses URLs and email files you supply; some checks perform DNS lookups for SPF/DKIM/DMARC.
+- Use it **only** on systems, networks, domains or data that you own or have **explicit written permission** to test.
+- Unauthorised access to or interference with computer systems is a criminal offence — in the UK under the **Computer Misuse Act 1990**, and under equivalent laws elsewhere.
+- Examples in this README use local lab addresses or documentation-reserved names; replace them only with targets that are in scope for you.
+- Provided "as is", without warranty (see LICENSE). The author accepts no responsibility for misuse.
+
+## 🧪 Project status
+
+- Learning project, not a production security product; results need manual verification.
+- No automated test suite yet.
+- Independent work — not part of assessed university coursework.
 
 ## 📄 License
 
